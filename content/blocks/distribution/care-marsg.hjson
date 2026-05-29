@@ -1,0 +1,21 @@
+type: Router
+name: "маршрутизатор"
+description: "просто обичний маршрутизатор"
+size: 1
+health: 50
+itemCapacity: 4
+speed: 0.03
+
+requirements: [
+  meral/6
+  meratit/2
+]
+
+category: distribution
+research: {
+    parent: care-conveyor
+    requirements: [
+        meral/120
+        meratit/60
+    ]
+}

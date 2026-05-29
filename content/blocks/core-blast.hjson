@@ -1,0 +1,23 @@
+type: CoreBlock
+name: "Core Blast"
+description: "Стартове ядро, яке залишилось після крушіння."
+size: 3
+health: 1300
+itemCapacity: 2000
+category: effect
+
+# Твій новий невидимий архітектор
+unitType: core-architect
+unitCapModifier: 1
+unitBuildTime: 1200
+
+# Ціна побудови
+requirements: [
+  meral/1000
+]
+
+research: {
+    planet: care
+    root: true
+    requirements: []
+}

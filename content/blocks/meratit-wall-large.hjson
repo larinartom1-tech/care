@@ -1,0 +1,17 @@
+type: Wall
+name: "Велика Стіна з Мератиту (Large Meratit Wall)"
+description: "Велика оборонна стіна з кристалічного Мератиту. Надзвичайно міцна перешкода для будь-якого ворога."
+size: 2
+health: 2320
+category: defense
+
+requirements: [
+  meratit/24
+]
+
+research: {
+  parent: meratit-wall
+  requirements: [
+    meratit/200
+  ]
+}

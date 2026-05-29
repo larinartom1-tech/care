@@ -1,0 +1,17 @@
+type: Wall
+name: "Стіна з Мералу (Meral Wall)"
+description: "Проста оборонна стіна з Мералу. Захищає ваші споруди від ворожого вогню."
+size: 1
+health: 380
+category: defense
+
+requirements: [
+  meral/6
+]
+
+research: {
+  parent: core-blast
+  requirements: [
+    meral/50
+  ]
+}

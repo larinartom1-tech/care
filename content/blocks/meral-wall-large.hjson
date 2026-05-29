@@ -1,0 +1,17 @@
+type: Wall
+name: "Велика Стіна з Мералу (Large Meral Wall)"
+description: "Велика оборонна стіна з Мералу. Покриває більшу площу і має значно більше здоров'я."
+size: 2
+health: 1520
+category: defense
+
+requirements: [
+  meral/24
+]
+
+research: {
+  parent: meral-wall
+  requirements: [
+    meral/200
+  ]
+}

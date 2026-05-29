@@ -1,0 +1,36 @@
+type: Drill
+name: "Бур Byr"
+description: "Потужний бур для видобутку meral та meratit."
+size: 3
+health: 360
+
+// Швидкість видобутку
+drillTime: 650
+
+// Рівень буріння
+tier: 4
+
+// Налаштування рендеру та текстур
+drawRim: false
+drawMineItem: true
+rotateSpeed: 3
+warmupSpeed: 0.05
+
+hasPower: false
+hasLiquids: false
+itemCapacity: 40
+
+
+requirements: [
+  meral/100
+  meratit/30
+]
+
+research: {
+  parent: core-blast
+  requirements: [
+    meral/90
+  ]
+}
+
+category: production

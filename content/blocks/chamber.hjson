@@ -1,0 +1,37 @@
+type: UnitFactory
+name: "Камера Chamber"
+description: "Виробляє бойових юнітів планети Care: Stihk T1 та Striper T2."
+size: 3
+health: 450
+category: units
+
+requirements: [
+  meral/150
+  meratit/50
+]
+
+plans: [
+  {
+    unit: stihk-t1
+    time: 450
+    requirements: [
+      meral/15
+    ]
+  }
+  {
+    unit: striper-t2
+    time: 950
+    requirements: [
+      meral/45
+      meratit/15
+    ]
+  }
+]
+
+research: {
+  parent: core-blast
+  requirements: [
+    meral/300
+    meratit/100
+  ]
+}
