@@ -3,6 +3,6 @@ displayName: "care"
 author: "ELBoia"
 description: "beta"
 subtitle: "betaV1.0"
-minGameVersion: 144
+minGameVersion: 146
 dependencies: [ ]
 hidden: false
